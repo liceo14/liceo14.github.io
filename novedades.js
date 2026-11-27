@@ -1,6 +1,14 @@
 // novedades.js - Cartelera de novedades del Liceo 14
 const NOVEDADES = [
 	{
+		titulo: "Inscripciones liceales para el año lectivo 2027",
+        fecha: "27 de noviembre, 2026",
+		contenido: `Próximamente Secundaria informará acerca de calendarios, procedimientos y requerimientos para realizar inscripciones para el año lectivo 2027. Mientras tanto, recomendamos contar con Identidad digital - Usuario gub.uy, herramienta fundamental para realizar trámites ante instituciones públicas y obtener servicios en línea.`,
+		imagen: "",
+		enlace: "https://www.dges.edu.uy/estudiantes/inscripciones",
+		lsu: ""
+	},
+	{
 		titulo: "Calendario de Exámenes Diciembre 2026",
         fecha: "29 de octubre, 2026",
 		contenido: "Calendario de Exámenes y Acreditaciones Plan EBI / 2013 Diciembre de 2026.",
