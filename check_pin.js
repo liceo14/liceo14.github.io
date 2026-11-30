@@ -6,7 +6,8 @@ function verificarPin(url, tipoAcceso) {
     const PINS = {
         "poite": "1954",
         "adscripto": "1935",
-        "plano": "1963"
+        "plano": "1963",
+		"reuniones": "liceo14"
     };
 
     // Obtenemos el PIN correcto según el tipo de acceso solicitado
