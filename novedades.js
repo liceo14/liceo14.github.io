@@ -1,10 +1,51 @@
 // novedades.js - Cartelera de novedades del Liceo 14
 const NOVEDADES = [
 	{
-		titulo: "Inscripciones liceales para el año lectivo 2027",
-        fecha: "27 de noviembre, 2026",
-		contenido: `Próximamente Secundaria informará acerca de calendarios, procedimientos y requerimientos para realizar inscripciones para el año lectivo 2027. Mientras tanto, recomendamos contar con Identidad digital - Usuario gub.uy, herramienta fundamental para realizar trámites ante instituciones públicas y obtener servicios en línea.`,
-		imagen: "",
+		titulo: "Atención familias.",
+        fecha: "10 de diciembre, 2026",
+		contenido: `Recordar las causales para asignación de turno (DIURNO = MATUTINO y VESPERTINO).`,
+		imagen: "https://lh3.googleusercontent.com/d/1xcF7r1jte3EjwL5lJZfxNU9Jmu2f5cqm",
+		enlace: "",
+		lsu: ""
+	},
+	{
+		titulo: "Inscripciones estudiantes 1EMS y recursantes.",
+        fecha: "10 de diciembre, 2026",
+		contenido: `1° EMS: deberán solicitar PASE.
+		
+		Recursantes de 7mo, 8vo y 9no, deberán confirmar inscripción o solicitar PASE.`,
+		imagen: "https://lh3.googleusercontent.com/d/1AWVP1rolNPlm_NgVIpIQPndxG9soCsa3",
+		enlace: "https://www.dges.edu.uy/estudiantes/inscripciones",
+		lsu: ""
+	},
+	{
+		titulo: "Inscripciones estudiantes de 7mo, 8vo y 9no de EBI.",
+        fecha: "10 de diciembre, 2026",
+		contenido: `Desde el 22 al 30 de diciembre:
+		- estudiantes de 7mo y 8vo (aprobación total o parcial).
+		- estudiantes de 9no (aprobación total o parcial)`,
+		imagen: "https://lh3.googleusercontent.com/d/1SAOLQhrHjDBTl0a62boKkgreXi9jDeU6",
+		enlace: "https://www.dges.edu.uy/estudiantes/inscripciones",
+		lsu: ""
+	},
+	{
+		titulo: "Atención escolares.",
+        fecha: "10 de diciembre, 2026",
+		contenido: `Alumnos provenientes de escuelas habilitadas, otros liceos oficiales, UTU, o con reválida, deben realizar trámite vía web.`,
+		imagen: "https://lh3.googleusercontent.com/d/1yyWBdk8v8LhZ-DRU1Extoge0I3u6M4c0",
+		enlace: "https://www.dges.edu.uy/estudiantes/inscripciones",
+		lsu: ""
+	},
+	{
+		titulo: "Inscripciones egresados de escuelas públicas.",
+        fecha: "10 de diciembre, 2026",
+		contenido: `Lunes 21 de diciembre: A-L
+		Martes 22 de diciembre: M-Z
+		
+		Lunes 28 de diciembre: ATRASADOS
+		
+		Los adultos responsables deberán concurrir para completar la ficha estudiantil y registro de la inscripción en el sistema.`,
+		imagen: "https://lh3.googleusercontent.com/d/1va6ofr-r9ngREgEmTUddYvAuhRvbNCVN",
 		enlace: "https://www.dges.edu.uy/estudiantes/inscripciones",
 		lsu: ""
 	},
