@@ -1,6 +1,22 @@
 // novedades.js - Cartelera de novedades del Liceo 14
 const NOVEDADES = [
 	{
+		titulo: "Horarios 2027 - Plan 2013 (extra edad).",
+        fecha: "10 de diciembre, 2026",
+		contenido: `La coordinación de centro se realizará los días martes.`,
+		imagen: "https://lh3.googleusercontent.com/d/10CehA6cFlCm62OOHv0nRA408sODOlr4t",
+		enlace: "",
+		lsu: ""
+	},
+	{
+		titulo: "Horarios 2027 - Plan EBI.",
+        fecha: "10 de diciembre, 2026",
+		contenido: `La coordinación de centro se realizará los días jueves.`,
+		imagen: "https://lh3.googleusercontent.com/d/19ohCwbSe7v1cCgWyvxnRdlnm1A7F_3yc",
+		enlace: "",
+		lsu: ""
+	},
+	{
 		titulo: "Atención familias.",
         fecha: "10 de diciembre, 2026",
 		contenido: `Recordar las causales para asignación de turno (DIURNO = MATUTINO y VESPERTINO).`,
