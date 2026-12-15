@@ -1,36 +1,23 @@
 // novedades.js - Cartelera de novedades del Liceo 14
 const NOVEDADES = [
 	{
-		titulo: "Horarios 2027 - Plan 2013 (extra edad).",
+		titulo: "Inscripciones egresados de escuelas públicas.",
         fecha: "10 de diciembre, 2026",
-		contenido: `La coordinación de centro se realizará los días martes.`,
-		imagen: "https://lh3.googleusercontent.com/d/10CehA6cFlCm62OOHv0nRA408sODOlr4t",
-		enlace: "",
-		lsu: ""
-	},
-	{
-		titulo: "Horarios 2027 - Plan EBI.",
-        fecha: "10 de diciembre, 2026",
-		contenido: `La coordinación de centro se realizará los días jueves.`,
-		imagen: "https://lh3.googleusercontent.com/d/19ohCwbSe7v1cCgWyvxnRdlnm1A7F_3yc",
-		enlace: "",
-		lsu: ""
-	},
-	{
-		titulo: "Atención familias.",
-        fecha: "10 de diciembre, 2026",
-		contenido: `Recordar las causales para asignación de turno (DIURNO = MATUTINO y VESPERTINO).`,
-		imagen: "https://lh3.googleusercontent.com/d/1xcF7r1jte3EjwL5lJZfxNU9Jmu2f5cqm",
-		enlace: "",
-		lsu: ""
-	},
-	{
-		titulo: "Inscripciones estudiantes 1EMS y recursantes.",
-        fecha: "10 de diciembre, 2026",
-		contenido: `1° EMS: deberán solicitar PASE.
+		contenido: `Lunes 21 de diciembre: A-L
+		Martes 22 de diciembre: M-Z
 		
-		Recursantes de 7mo, 8vo y 9no, deberán confirmar inscripción o solicitar PASE.`,
-		imagen: "https://lh3.googleusercontent.com/d/1AWVP1rolNPlm_NgVIpIQPndxG9soCsa3",
+		Lunes 28 de diciembre: ATRASADOS
+		
+		Los adultos responsables deberán concurrir para completar la ficha estudiantil y registro de la inscripción en el sistema.`,
+		imagen: "https://lh3.googleusercontent.com/d/1va6ofr-r9ngREgEmTUddYvAuhRvbNCVN",
+		enlace: "https://www.dges.edu.uy/estudiantes/inscripciones",
+		lsu: ""
+	},
+	{
+		titulo: "Atención escolares.",
+        fecha: "10 de diciembre, 2026",
+		contenido: `Alumnos provenientes de escuelas habilitadas, otros liceos oficiales, UTU, o con reválida, deben realizar trámite vía web.`,
+		imagen: "https://lh3.googleusercontent.com/d/1yyWBdk8v8LhZ-DRU1Extoge0I3u6M4c0",
 		enlace: "https://www.dges.edu.uy/estudiantes/inscripciones",
 		lsu: ""
 	},
@@ -45,24 +32,21 @@ const NOVEDADES = [
 		lsu: ""
 	},
 	{
-		titulo: "Atención escolares.",
+		titulo: "Inscripciones estudiantes 1EMS y recursantes.",
         fecha: "10 de diciembre, 2026",
-		contenido: `Alumnos provenientes de escuelas habilitadas, otros liceos oficiales, UTU, o con reválida, deben realizar trámite vía web.`,
-		imagen: "https://lh3.googleusercontent.com/d/1yyWBdk8v8LhZ-DRU1Extoge0I3u6M4c0",
+		contenido: `1° EMS: deberán solicitar PASE.
+		
+		Recursantes de 7mo, 8vo y 9no, deberán confirmar inscripción o solicitar PASE.`,
+		imagen: "https://lh3.googleusercontent.com/d/1AWVP1rolNPlm_NgVIpIQPndxG9soCsa3",
 		enlace: "https://www.dges.edu.uy/estudiantes/inscripciones",
 		lsu: ""
 	},
 	{
-		titulo: "Inscripciones egresados de escuelas públicas.",
+		titulo: "Atención familias.",
         fecha: "10 de diciembre, 2026",
-		contenido: `Lunes 21 de diciembre: A-L
-		Martes 22 de diciembre: M-Z
-		
-		Lunes 28 de diciembre: ATRASADOS
-		
-		Los adultos responsables deberán concurrir para completar la ficha estudiantil y registro de la inscripción en el sistema.`,
-		imagen: "https://lh3.googleusercontent.com/d/1va6ofr-r9ngREgEmTUddYvAuhRvbNCVN",
-		enlace: "https://www.dges.edu.uy/estudiantes/inscripciones",
+		contenido: `Recordar las causales para asignación de turno (DIURNO = MATUTINO y VESPERTINO).`,
+		imagen: "https://lh3.googleusercontent.com/d/1xcF7r1jte3EjwL5lJZfxNU9Jmu2f5cqm",
+		enlace: "",
 		lsu: ""
 	},
 	{
