@@ -1,12 +1,5 @@
 [
   {
-    "titulo": "Calendario de Exámenes Diciembre 2026",
-    "contenido": "Calendario de Exámenes y Acreditaciones Plan EBI / 2013 Diciembre de 2026.",
-    "imagen": "https://lh3.googleusercontent.com/d/1w0HAmU4-8478aYoCf5poE8MpFd1Y4KTJ",
-    "enlace": "novedades.html",
-	"lsu": ""
-  },
-  {
     "titulo": "Inscripciones egresados de 6to año de escuelas públicas",
     "contenido": "A partir del 21/12, presentar toda la documentación requerida.",
     "imagen": "https://lh3.googleusercontent.com/d/1va6ofr-r9ngREgEmTUddYvAuhRvbNCVN",
@@ -31,6 +24,13 @@
     "titulo": "Atención familias",
     "contenido": "La asignación de turno es potestad de la Dirección Liceal.",
     "imagen": "https://lh3.googleusercontent.com/d/1xcF7r1jte3EjwL5lJZfxNU9Jmu2f5cqm",
+    "enlace": "novedades.html",
+	"lsu": ""
+  },
+  {
+    "titulo": "Calendario de Exámenes Diciembre 2026",
+    "contenido": "Calendario de Exámenes y Acreditaciones Plan EBI / 2013 Diciembre de 2026.",
+    "imagen": "https://lh3.googleusercontent.com/d/1w0HAmU4-8478aYoCf5poE8MpFd1Y4KTJ",
     "enlace": "novedades.html",
 	"lsu": ""
   },
