@@ -50,6 +50,30 @@ const NOVEDADES = [
 		lsu: ""
 	},
 	{
+		titulo: "Becas BUTIÁ 2027.",
+        fecha: "10 de diciembre, 2026",
+		contenido: `Inscripciones habilitadas desde el 30/11/2026 al 15/03/2027.`,
+		imagen: "https://lh3.googleusercontent.com/d/133QAyxerW7hVNV_7CKUSF86A4B1wt72Z",
+		enlace: "",
+		lsu: ""
+	},
+	{
+		titulo: "Horarios 2027 - Plan 2013 (extra edad).",
+        fecha: "10 de diciembre, 2026",
+		contenido: `La coordinación de centro se realizará los días martes.`,
+		imagen: "https://lh3.googleusercontent.com/d/10CehA6cFlCm62OOHv0nRA408sODOlr4t",
+		enlace: "",
+		lsu: ""
+	},
+	{
+		titulo: "Horarios 2027 - Plan EBI.",
+        fecha: "10 de diciembre, 2026",
+		contenido: `La coordinación de centro se realizará los días jueves.`,
+		imagen: "https://lh3.googleusercontent.com/d/19ohCwbSe7v1cCgWyvxnRdlnm1A7F_3yc",
+		enlace: "",
+		lsu: ""
+	},
+	{
 		titulo: "Calendario de Exámenes Diciembre 2026",
         fecha: "29 de octubre, 2026",
 		contenido: "Calendario de Exámenes y Acreditaciones Plan EBI / 2013 Diciembre de 2026.",
