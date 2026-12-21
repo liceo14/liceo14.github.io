@@ -50,6 +50,14 @@ const NOVEDADES = [
 		lsu: ""
 	},
 	{
+		titulo: "APE 2027.",
+        fecha: "10 de diciembre, 2026",
+		contenido: `Horarios actividades APE febrero 2027.`,
+		imagen: "",
+		enlace: "https://drive.google.com/drive/folders/1phqjyuzEJqDysfyN26HTWQulALm-1MiL",
+		lsu: ""
+	},
+	{
 		titulo: "Becas BUTIÁ 2027.",
         fecha: "10 de diciembre, 2026",
 		contenido: `Inscripciones habilitadas desde el 30/11/2026 al 15/03/2027.`,
