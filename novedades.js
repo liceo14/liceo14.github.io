@@ -1,11 +1,31 @@
 // novedades.js - Cartelera de novedades del Liceo 14
 const NOVEDADES = [
 	{
-		titulo: "Calendario de Exámenes febrero 2027",
-        fecha: "22 de diciembre, 2026",
-		contenido: "Calendario de Exámenes y Acreditaciones Plan EBI / 2013 febrero de 2027.",
-		imagen: "https://lh3.googleusercontent.com/d/1m4-Hug6iI1ovAkdd0e1ZT-L8EVLgYAat",
-		enlace: "novedades.html",
+		titulo: "Inscripciones Febrero 2027 - Egresados de 6to. año",
+        fecha: "30 de diciembre, 2026",
+		contenido: "Inscripciones para estudiantes escolares egresados.",
+		imagen: "",
+		enlace: "https://drive.google.com/file/d/1i2aJc7NwQM5-omWOw35onWUauFQN8OhL/view?usp=drive_link",
+		lsu: ""
+	},
+	{
+		titulo: "Inscripciones Febrero 2027 - Estudiantes de EBI, EMS",
+        fecha: "30 de diciembre, 2026",
+		contenido: `Inscripciones para estudiantes de:
+		7mo, 8vo, 9no
+		1° EMS
+		Recursantes de 7mo, 8vo y 9no
+		Recursantes de 1° EMS`,
+		imagen: "",
+		enlace: "https://drive.google.com/file/d/1ATePZOcyYiJxifZMQloHx6pvNWkoQptg/view?usp=drive_link",
+		lsu: ""
+	},
+	{
+		titulo: "Inscripciones Febrero 2027 - Estudiantes de Plan 2013",
+        fecha: "30 de diciembre, 2026",
+		contenido: "Inscripciones para estudiantes de Plan 2013",
+		imagen: "",
+		enlace: "https://drive.google.com/file/d/1oczMTJA9Q6CK9pGQPElkxFWDOXj0_veY/view?usp=drive_link",
 		lsu: ""
 	},
 	{
